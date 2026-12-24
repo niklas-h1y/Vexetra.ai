@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10121a">
+  <title>Vexetra — Experimental AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Vexetra home"><span class="brand-mark">V</span><span>VEXETRA</span></a>
+      <div class="model-state"><span class="status-dot"></span><span id="status">Checking model…</span></div>
+    </header>
+    <section class="conversation" aria-live="polite">
+      <div class="welcome" id="welcome">
+        <div class="orb">V</div>
+        <p class="eyebrow">EXPERIMENTAL LANGUAGE MODEL</p>
+        <h1>Meet Vexetra.</h1>
+        <p class="subtitle">A language model in the making. Ask a question to test the current build.</p>
+      </div>
+      <div id="messages" class="messages"></div>
+    </section>
+    <form id="chat-form" class="composer">
+      <label class="sr-only" for="prompt">Message Vexetra</label>
+      <textarea id="prompt" rows="1" maxlength="4000" placeholder="Message Vexetra…" required></textarea>
+      <button id="send" type="submit" aria-label="Send message">↑</button>
+      <p class="disclaimer">Vexetra is an early experimental model. Its responses may be incomplete or nonsensical.</p>
+    </form>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
